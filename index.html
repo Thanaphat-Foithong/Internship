@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GeoTrip Mockup</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100">
+<!-- Navbar -->
+<header class="w-full bg-white shadow">
+  <div class="max-w-7xl mx-auto px-3 py-3 flex items-center">
+    <div class="flex items-center gap-2">
+      <img 
+        src="uploads/logo-Cutfx7YM.png" 
+        alt="Logo"
+        class="h-10 w-auto object-contain"
+      >
+    </div>
+    <nav class="hidden md:flex items-center gap-2 text-sm text-slate-700 ml-6">
+      <button class="flex items-center gap-1 px-3 py-2 rounded-md hover:bg-slate-100 hover:text-blue-600">
+        <span>Home</span>
+        <span class="text-xs">▼</span>
+      </button>
+
+      <!-- Dropdown -->
+      <div class="relative group">
+        <button class="flex items-center gap-1 px-3 py-2 rounded-md hover:bg-slate-100 hover:text-blue-600">
+          <span>Listing</span>
+          <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full mt-2 hidden group-hover:block bg-white shadow-lg rounded-md w-44 py-2">
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Hotels</a>
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Tours</a>
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Restaurants</a>
+        </div>
+      </div>
+
+      <div class="relative group">
+        <button class="flex items-center gap-1 px-3 py-2 rounded-md hover:bg-slate-100 hover:text-blue-600">
+          <span>Pages</span>
+          <span class="text-xs">▼</span>
+        </button>
+
+        <div class="absolute left-0 top-full mt-2 hidden group-hover:block bg-white shadow-lg rounded-md w-44 py-2">
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">About</a>
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Contact</a>
+        </div>
+      </div>
+
+      <div class="relative group">
+        <button class="flex items-center gap-1 px-3 py-2 rounded-md hover:bg-slate-100 hover:text-blue-600">
+          <span>Menu</span>
+          <span class="text-xs">▼</span>
+        </button>
+
+        <div class="absolute left-0 top-full mt-2 hidden group-hover:block bg-white shadow-lg rounded-md w-44 py-2">
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Option 1</a>
+          <a href="#" class="block px-4 py-2 text-sm hover:bg-blue-50">Option 2</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="ml-auto flex items-center gap-4 text-sm">
+    <button class="hidden md:inline  text-black px-4 py-2 rounded-md hover:text-blue-700 transition">
+        INR | 🌐
+    </button>
+    </div>
+      <!-- button Sign In / Register -->
+      <div class="relative group">
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-md text-sm font-medium flex items-center gap-2">           
+        <i class="fa-solid fa-circle-user text-2xl"></i>
+          Sign In / Register
+        </button>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+    <section class="bg-blue-600 py-8">
+    <div class="max-w-6xl mx-auto px-4">
+
+        <div class="grid gap-4 md:grid-cols-[2fr,2fr,1.5fr,1fr]">
+
+        <!-- WHERE -->
+        <div class="flex flex-col">
+            <label class="text-xs font-semibold text-white uppercase tracking-wide mb-1">
+            Where
+            </label>
+
+            <div class="bg-white rounded-xl px-4 py-3 flex items-center gap-2">
+            <i class="fa-duotone fa-solid fa-location-dot" style="--fa-primary-color: #1e5ecc; --fa-secondary-color: #1e5ecc;"></i>
+            <input type="text" placeholder="Going To"
+                    class="w-full outline-none text-sm font-medium text-slate-700" />
+            </div>
+        </div>
+
+        <!-- CHECK-IN -->
+        <div class="flex flex-col">
+            <label class="text-xs font-semibold text-white uppercase tracking-wide mb-1">
+            Checkin & Checkout
+            </label>
+
+            <div class="bg-white rounded-xl px-4 py-3 flex items-center gap-2">
+            <span>📅</span>
+            <input type="text" placeholder="Choose Date"
+                    class="w-full outline-none text-sm font-medium text-slate-700" />
+            </div>
+        </div>
+
+        <!-- GUESTS -->
+        <div class="flex flex-col">
+            <label class="text-xs font-semibold text-white uppercase tracking-wide mb-1">
+            Guests & Rooms
+            </label>
+
+            <div class="bg-white rounded-xl px-4 py-3 flex items-center gap-2">
+            <span>👤</span>
+            <input type="text" value="1 Room, 1 Adult"
+                    class="w-full outline-none text-sm font-medium text-slate-700" />
+            </div>
+        </div>
+
+        <!-- Button -->
+        <div class="flex flex-col">
+            <label class="text-xs font-semibold text-white uppercase tracking-wide mb-1 opacity-0">
+            Search
+            </label>
+
+            <button class="bg-yellow-400 hover:bg-yellow-500 rounded-xl text-slate-900 font-semibold text-sm flex items-center justify-center h-full">
+            🔍 Search
+            </button>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Content -->
+  <main class="max-w-6xl mx-auto py-8 px-4 md:px-0 flex flex-col md:flex-row gap-6">
+    <!-- Filters sidebar -->
+    <aside class="md:w-1/3 lg:w-1/4 bg-white rounded-2xl shadow-sm p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-semibold text-slate-800">Filters</h2>
+        <button class="text-xs text-blue-600 font-medium">Clear All</button>
+      </div>
+      <p class="text-xs text-slate-500">Showing 180 Hotels</p>
+
+      <div class="border-t pt-4">
+        <h3 class="text-sm font-semibold text-slate-800 mb-3">Bed Type</h3>
+        <div class="grid grid-cols-2 gap-2 text-xs">
+          <button class="border rounded-md py-2">1 Double Bed</button>
+          <button class="border rounded-md py-2">2 Beds</button>
+          <button class="border rounded-md py-2">1 Single Bed</button>
+          <button class="border rounded-md py-2">3 Beds</button>
+          <button class="border rounded-md py-2 col-span-2">King Bed</button>
+        </div>
+      </div>
+
+      <div class="border-t pt-4">
+        <h3 class="text-sm font-semibold text-slate-800 mb-3">Popular Filters</h3>
+        <label class="flex items-center gap-2 text-sm">
+          <input type="checkbox" class="w-4 h-4">
+          <span>Free Cancellation Available</span>
+        </label>
+      </div>
+    </aside>
+
+    <!-- Result list -->
+    <section class="flex-1 space-y-4">
+      <!-- Top bar -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <h2 class="font-semibold text-slate-800">
+          Showing <span class="font-bold">280</span> Search Results
+        </h2>
+
+        <div class="flex items-center gap-3">
+          <!-- Map toggle mock -->
+          <button class="flex items-center gap-2 text-xs bg-white rounded-full px-3 py-1 shadow-sm">
+            <span class="inline-flex w-8 h-4 bg-slate-200 rounded-full items-center">
+              <span class="w-3 h-3 bg-white rounded-full ml-0.5"></span>
+            </span>
+            <span>Map</span>
+          </button>
+
+          <!-- Tabs -->
+          <div class="bg-white rounded-full p-1 flex text-xs">
+            <button class="px-3 py-1 rounded-full bg-blue-600 text-white font-medium">
+              Our Trending
+            </button>
+            <button class="px-3 py-1 rounded-full text-slate-700">
+              Most Popular
+            </button>
+            <button class="px-3 py-1 rounded-full text-slate-700">
+              Lowest Price
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hotel card -->
+      <article class="bg-white rounded-2xl shadow-sm p-4 md:p-5 flex flex-col md:flex-row gap-4">
+        <!-- Image -->
+        <div class="md:w-1/3">
+          <div class="rounded-xl overflow-hidden h-40 md:h-48 bg-slate-200">
+            <!-- แทนรูปจริงด้วยสีเทา ถ้าอยากใช้รูปจริงก็ <img ...> ทับเลย -->
+            <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=800"
+                 alt="Hotel"
+                 class="w-full h-full object-cover">
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="flex-1 flex flex-col gap-2 md:gap-3">
+          <!-- ชื่อ + rating ขวาบน -->
+          <div class="flex justify-between gap-3">
+            <div>
+              <div class="text-yellow-400 text-xs mb-1">★★★★★</div>
+              <h3 class="text-lg font-semibold text-slate-800">
+                Hotel Chancellor@Orchard
+              </h3>
+              <p class="text-xs text-slate-500">
+                Waterloo and Southwark · 9.8 km from Delhi Airport ·
+                <a href="#" class="text-blue-600 underline">Show on Map</a>
+              </p>
+            </div>
+            <div class="flex flex-col items-end gap-1">
+              <span class="text-xs text-slate-500">Exceptional</span>
+              <span class="bg-orange-400 text-white text-sm font-semibold rounded-md px-2 py-1">
+                4.8
+              </span>
+              <span class="text-[11px] text-slate-500">3,014 reviews</span>
+            </div>
+          </div>
+
+          <!-- tags -->
+          <div class="flex flex-wrap gap-2 text-[11px] mt-1">
+            <span class="border rounded-md px-2 py-1">Parking</span>
+            <span class="border rounded-md px-2 py-1">WiFi</span>
+            <span class="border rounded-md px-2 py-1">Eating</span>
+            <span class="border rounded-md px-2 py-1">Cooling</span>
+            <span class="border rounded-md px-2 py-1">Pet</span>
+          </div>
+
+          <p class="text-sm text-slate-700 mt-1">
+            Standard Twin Double Room
+          </p>
+          <p class="text-xs text-slate-500">
+            Last booked 25min ago
+          </p>
+
+          <div class="mt-2 flex flex-col md:flex-row md:items-end justify-between gap-3">
+            <!-- promo text -->
+            <div class="space-y-1">
+              <div class="inline-block bg-emerald-100 text-emerald-700 text-[11px] font-semibold px-3 py-1 rounded-md">
+                Free Cancellation, till 1 hour of Pick up
+              </div>
+              <p class="text-[11px] text-slate-600">
+                Login & get additional $15 Off Using Visa card
+              </p>
+            </div>
+
+            <!-- price -->
+            <div class="text-right space-y-1">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold">
+                <span class="bg-rose-100 text-rose-600 px-2 py-1 rounded-md">15% Off</span>
+              </div>
+              <div class="text-xs text-slate-400 line-through">US$79</div>
+              <div class="text-2xl font-bold text-rose-600">$59</div>
+              <div class="text-[11px] text-slate-500">
+                +$22 taxes & Fees · For 2 Nights
+              </div>
+              <button class="mt-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-md">
+                See Availability
+              </button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
